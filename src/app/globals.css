@@ -97,6 +97,26 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(51, 255, 228) #090c0f;
+}
+
+html::-webkit-scrollbar {
+  width: 9px;
+}
+
+html::-webkit-scrollbar-track {
+  background: #090c0f;
+}
+
+html::-webkit-scrollbar-thumb {
+  border: 2px solid #090c0f;
+  border-radius: 999px;
+  background: #5ff8eb9e;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: #5ff8eb9e;
 }
 
 body {
@@ -117,6 +137,20 @@ html.light-mode {
   color-scheme: light;
   --panel: #ffffff;
   --panel-alt: #f1f4f8;
+  scrollbar-color: #7b9b87 #eef2ef;
+}
+
+html.light-mode::-webkit-scrollbar-track {
+  background: #eef2ef;
+}
+
+html.light-mode::-webkit-scrollbar-thumb {
+  border-color: #eef2ef;
+  background: #7b9b87;
+}
+
+html.light-mode::-webkit-scrollbar-thumb:hover {
+  background: #587a64;
 }
 
 html.light-mode body {
